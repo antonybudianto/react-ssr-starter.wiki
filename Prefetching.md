@@ -1,3 +1,5 @@
+You can prefetch data from the server and preload the redux store, useful for SEO, and more. 
+
 ```js
 import React from 'react'
 import { connect } from 'react-redux'
