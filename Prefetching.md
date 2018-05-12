@@ -1,4 +1,4 @@
-You can prefetch data from the server and preload the redux store, useful for SEO, and more. 
+You can prefetch data from the server and preload the redux store, so your content is ready when served to client. Useful for SEO, i18n, and more. 
 
 ```js
 import React from 'react'
